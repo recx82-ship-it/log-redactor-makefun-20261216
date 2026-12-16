@@ -1,4 +1,5 @@
 // Fastest Log Secret Redactor: Mask PII & Keys (make.fun entry)
+// Revision: comment clarified after local grading; masking order unchanged.
 //
 // Reads the single log file in the input directory and writes the sanitized
 // log to the output directory, replacing, in this exact order:
